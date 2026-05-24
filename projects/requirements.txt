@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+pypdf
+langchain-text-splitters
+groq
+python-docx
+pandas
+openpyxl
+xlrd
+python-pptx
+youtube-transcript-api

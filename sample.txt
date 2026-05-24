@@ -1,0 +1,3 @@
+LangChain is a framework for building LLM applications.
+It was created by shashank srivastava.
+It helps in building AI apps quickly.

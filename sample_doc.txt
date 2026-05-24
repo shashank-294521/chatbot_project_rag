@@ -1,0 +1,16 @@
+LangChain is a framework for developing applications powered by large language models.
+
+It enables applications that:
+- Are context-aware: connect a language model to sources of context
+- Can reason: rely on a language model to reason about what actions to take
+
+The main components of LangChain are:
+1. Models: LLMs and Chat Models
+2. Prompts: Prompt Templates and Example Selectors
+3. Chains: Sequences of calls to LLMs or other utilities
+4. Memory: Persist application state between runs
+5. Agents: Let LLMs take actions using tools
+6. Retrievers: Interface for fetching relevant documents
+
+LangChain was created by Harrison Chase and released in October 2022.
+It quickly became one of the most popular open-source projects.
